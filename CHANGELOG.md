@@ -4,12 +4,24 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.26] - 2026-12-10
+
+### Bug Fixes
+- Clear RUSTSEC advisories and group codeql-action bumps [skip release] (#137) ([5b7dca6](https://github.com/pallewela/rusta/commit/5b7dca6f0f58caa444d03c734f3e078015fdce9b))
+
+### Dependencies
+- Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#139) ([0a980cc](https://github.com/pallewela/rusta/commit/0a980ccf0f284adb7126febea1a776bbfc2126ef))
+- Bump the cargo-minor-and-patch group across 1 directory with 2 updates (#132) ([1109cba](https://github.com/pallewela/rusta/commit/1109cbafc2c6ac0bf0588e123ac0a09981b3a0cb))
+
 ## [1.3.25] - 2026-11-21
 
 ### Dependencies
 - Bump the cargo-minor-and-patch group with 3 updates (#129) ([9d3e1cd](https://github.com/pallewela/rusta/commit/9d3e1cd968a36f33cdabf30c96c233076dc74dac))
 - Bump taiki-e/install-action from 2.87.19 to 2.90.5 (#131) ([51f6288](https://github.com/pallewela/rusta/commit/51f6288cc44301519cb87c365b6ff2eea93c23f3))
 - Bump Swatinem/rust-cache (#130) ([69adf8e](https://github.com/pallewela/rusta/commit/69adf8ea88d3e25b99dcb3ef30c7e5f3ea9b882f))
+
+### Documentation
+- Release v1.3.25 [skip release] ([8bb764b](https://github.com/pallewela/rusta/commit/8bb764b4bd1a7155196720c6b9ee62b258f469c2))
 
 ## [1.3.24] - 2026-11-14
 
