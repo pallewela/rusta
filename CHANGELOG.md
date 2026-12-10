@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.27] - 2026-12-10
+
+### Dependencies
+- Bump ossf/scorecard-action from 2.5.0 to 2.6.0 (#133) ([68cc2a4](https://github.com/pallewela/rusta/commit/68cc2a4a7cf0386c53478556fdf0250d30dd6745))
+- Bump the codeql-action group with 3 updates (#138) ([0415a7e](https://github.com/pallewela/rusta/commit/0415a7e677e80eb56bfe4197f90e2d19524186b8))
+- Bump taiki-e/install-action from 2.90.5 to 2.90.16 (#140) ([7523848](https://github.com/pallewela/rusta/commit/75238486afa9cd72e7d8416529b2404e39836e17))
+
 ## [1.3.26] - 2026-12-10
 
 ### Bug Fixes
@@ -12,6 +19,9 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Dependencies
 - Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#139) ([0a980cc](https://github.com/pallewela/rusta/commit/0a980ccf0f284adb7126febea1a776bbfc2126ef))
 - Bump the cargo-minor-and-patch group across 1 directory with 2 updates (#132) ([1109cba](https://github.com/pallewela/rusta/commit/1109cbafc2c6ac0bf0588e123ac0a09981b3a0cb))
+
+### Documentation
+- Release v1.3.26 [skip release] ([50e5d88](https://github.com/pallewela/rusta/commit/50e5d8880656e1369cab50eb08358e3d24b60108))
 
 ## [1.3.25] - 2026-11-21
 
