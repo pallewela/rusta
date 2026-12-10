@@ -22,3 +22,8 @@ updates:
     commit-message:
       prefix: "ci"
       include: scope
+    groups:
+      # init and analyze must run the same version, so bump them together.
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
