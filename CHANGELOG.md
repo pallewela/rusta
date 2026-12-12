@@ -4,12 +4,21 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.28] - 2026-12-12
+
+### Dependencies
+- Bump serde (#141) ([4029841](https://github.com/pallewela/rusta/commit/40298419721b7c5fb0feb40bc7167d5d92da17cf))
+- Bump taiki-e/install-action from 2.90.16 to 2.90.17 (#142) ([a1f88e2](https://github.com/pallewela/rusta/commit/a1f88e29ccb7fc23edc90175a8eaf9ceeb146c4c))
+
 ## [1.3.27] - 2026-12-10
 
 ### Dependencies
 - Bump ossf/scorecard-action from 2.5.0 to 2.6.0 (#133) ([68cc2a4](https://github.com/pallewela/rusta/commit/68cc2a4a7cf0386c53478556fdf0250d30dd6745))
 - Bump the codeql-action group with 3 updates (#138) ([0415a7e](https://github.com/pallewela/rusta/commit/0415a7e677e80eb56bfe4197f90e2d19524186b8))
 - Bump taiki-e/install-action from 2.90.5 to 2.90.16 (#140) ([7523848](https://github.com/pallewela/rusta/commit/75238486afa9cd72e7d8416529b2404e39836e17))
+
+### Documentation
+- Release v1.3.27 [skip release] ([905c47d](https://github.com/pallewela/rusta/commit/905c47d8a6e4f9be8763cf2dfb92173a220b5b79))
 
 ## [1.3.26] - 2026-12-10
 
