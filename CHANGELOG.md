@@ -4,11 +4,22 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.29] - 2026-12-19
+
+### Dependencies
+- Bump taiki-e/install-action from 2.90.17 to 2.91.2 (#146) ([5fd660c](https://github.com/pallewela/rusta/commit/5fd660cea672fddbebc2670a06b22febc8ecee40))
+- Bump Swatinem/rust-cache (#145) ([5addec2](https://github.com/pallewela/rusta/commit/5addec2a7b80de2f16de6247eb1f14b1668a3f8b))
+- Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#144) ([009863e](https://github.com/pallewela/rusta/commit/009863e2d57c62f75a6f37a44e92f11c4479f892))
+- Bump the codeql-action group with 3 updates (#143) ([e55cc8b](https://github.com/pallewela/rusta/commit/e55cc8bfa5c4f5315409cb16ddd6f4f068e6d131))
+
 ## [1.3.28] - 2026-12-12
 
 ### Dependencies
 - Bump serde (#141) ([4029841](https://github.com/pallewela/rusta/commit/40298419721b7c5fb0feb40bc7167d5d92da17cf))
 - Bump taiki-e/install-action from 2.90.16 to 2.90.17 (#142) ([a1f88e2](https://github.com/pallewela/rusta/commit/a1f88e29ccb7fc23edc90175a8eaf9ceeb146c4c))
+
+### Documentation
+- Release v1.3.28 [skip release] ([4dc27ef](https://github.com/pallewela/rusta/commit/4dc27ef2acaecbd5c18304bf25c1af807ffe0f56))
 
 ## [1.3.27] - 2026-12-10
 
